@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Maria Vitória</title>
+
+    <!-- jQuery e jQuery Mobile -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.5.0-alpha.1/jquery.mobile-1.5.0-alpha.1.min.js"></script>
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Página Principal -->
+    <div data-role="page" id="home">
+
+        <!-- Cabeçalho -->
+        <header data-role="header">
+        
+            <h1>
+                Portfólio Maria Vitória
+            </h1>
+            <p>Bem-vindo ao meu espaço criativo!</p>
+        </header>
+
+        <!-- Navbar -->
+        <div data-role="navbar">
+
+            <ul>
+                <li><a href="#sobre" class="menu" data-section="sobre">Sobre</a></li>
+                <li><a href="#projetos" class="menu" data-section="projetos">Projetos</a></li>
+                <li><a href="#cursos" class="menu" data-section="cursos">Cursos</a></li>
+                <li><a href="#contato" class="menu" data-section="contato">Contato</a></li>
+
+            </ul>
+        </div>
+
+        <!-- Conteúdo Principal -->
+        <div role="main" class="ui-content">
+
+            <!-- Sobre -->
+            <section id="sobre" class="active">
+                <h1>Sobre mim</h1>
+                
+                <div class="card">
+                    <p>Olá! Sou Maria Vitória, tenho 18 anos e atuo como desenvolvedora web, com experiência em HTML, CSS, JavaScript e jQuery. <br>
+                    Sou apaixonada por tecnologia e design, sempre buscando transformar ideias em soluções criativas e funcionais. <br>
+                    
+                    Tenho como pontos fortes a dedicação, curiosidade e vontade constante de aprender.
+                    <br>
+                    Valorizo muito o trabalho em equipe,
+                    a troca de conhecimento e os desafios que contribuem para o crescimento pessoal e profissional. Além da área técnica,
+                    também me envolvo em projetos educacionais e sociais, exercendo papéis de liderança e monitoria, o que fortalece minha
+                    comunicação e capacidade de ensinar.
+                    <br>
+                    Meu objetivo é continuar evoluindo como profissional, unindo criatividade e tecnologia para desenvolver projetos que
+                    tenham impacto positivo.</p>
+                </div>
+
+                <hr>
+
+                <!-- Toggle Formação -->
+                <a href="#" id="mostrarFormacao" data-role="button" data-inline="true">📚 Formação</a>
+                <div id="textoFormacao" class="conteudo" style="display:none;">
+                    🌟 Estudo na 3ª serie do ensino médio na <b>Escola Godofredo Schneider</b>, em Vila Velha, e faço o técnico em <b>Informática
+                        para Internet</b> no Senac Vitória.
+                </div>
+
+                <!-- Toggle Habilidades -->
+                <a href="#" id="mostrarHabilidades" data-role="button" data-inline="true">💡 Habilidades</a>
+                <div id="textoHabilidades" class="conteudo" style="display:none;">
+                    <ul>
+                    <li>Comunicação;</li>
+                    <li>Matemática;</li>
+                    <li>Organização;</li>
+                    <li>Aprendo rápido;</li>
+                    <li>Liderança.</li>
+                    </ul>
+                        
+                    
+                </div>
+
+                <!-- Toggle Experiências e Conquistas -->
+                <a href="#" id="mostrarExperiencias" data-role="button" data-inline="true">🏆 Experiências e
+                    Conquistas</a>
+                <div id="textoExperiencias" class="conteudo" style="display:none;">
+                    Vice-líder de turma, Monitora de Matemática, Aluna Destaque.
+                    <br>
+                    Projetos: site para cliente, app de trabalhadores, apresentação de pitch (ganhadora). 
+                    <br>
+                    Experiência com <b>HTML, CSS, JavaScript e jQuery</b>.
+                </div>
+
+                <!-- Toggle Objetivo -->
+                <a href="#" id="mostrarObjetivo" data-role="button" data-inline="true">🎯 Objetivo</a>
+                <div id="textoObjetivo" class="conteudo" style="display:none;">
+                    Crescer profissionalmente na área de tecnologia, sempre buscando novos desafios e evolução pessoal.
+                </div>
+
+                <!-- Toggle Hobbies -->
+                <a href="#" id="mostrarHobbies" data-role="button" data-inline="true">✨ Hobbies</a>
+                <div id="textoHobbies" class="conteudo" style="display:none;">
+                    Ler livros, viajar, montar cubo mágico e investir.
+                </div>
+
+                <!-- Toggle Extras -->
+                <a href="#" id="mostrarExtras" data-role="button" data-inline="true">💼 Extras</a>
+                <div id="textoExtras" class="conteudo" style="display:none;">
+                    Faço tranças nagô, doces e cones trufados, elaboro formulários, inglês iniciante.
+                </div>
+
+            </section>
+
+            <!-- Projetos -->
+
+            <section id="projetos">
+                <h1>Meus Projetos</h1>
+
+                <h2>💻 Tecnologia / Desenvolvimento</h2>
+                
+                <h3>Ela pode+</h3>
+                
+                <div class="card">   
+                    <p>O projeto “Ela Pode +”, desenvolvido por Maria Vitória, Yarllane e Pedro, da equipe Alpha Tec do Senac Vitória, é uma
+                    plataforma criada para empoderar mulheres e promover a igualdade de gênero no mercado de trabalho. <br>
+                    
+                    O protótipo reúne três frentes principais:
+                    <ul>
+                    
+                    <li>Mentoria: conexão entre mulheres e profissionais experientes, para apoiar no desenvolvimento de carreira.</li>
+                    
+                    <li>Vagas de emprego: oportunidades em empresas comprometidas com diversidade e inclusão.</li>
+                    
+                    <li>Cursos: capacitações voltadas às competências mais demandadas pelo mercado.</li>
+                    </ul>
+                    Com uma interface simples e acessível, o projeto busca reduzir desigualdades, ampliar oportunidades e fortalecer o
+                    protagonismo feminino.
+                    <br>
+                    👉 A equipe Alpha Tec foi a grande vencedora no pitch, destacando-se pela relevância social da ideia e pela clareza na
+                    apresentação da solução.
+                    <br>
+                    <b> link do protótipo:</b> <a data-role="button" href="https://pedrotavares05.github.io/ela-pode-/index.html" target="_blank">https://pedrotavares05.github.io/ela-pode-/index.html</a>
+                </p>
+                </div>
+
+                <h3>Projeto</h3>
+                <div class="card">
+                  <p>Descrição do projeto 2.</p>
+                </div>
+
+                <h2>🎨 Design / Criatividade</h2>
+                    <h3>Panfleto “Ela Pode +”</h3>
+                    <div class="card">
+                        <p>Categoria: Design Gráfico / Criatividade
+                        <br>
+                        Descrição: Criação do design visual de um panfleto institucional para o projeto Ela Pode +, uma plataforma digital de
+                        empregabilidade voltada para mulheres.
+                        <br> O material apresenta o desafio enfrentado no mercado de trabalho, os diferenciais
+                        da solução proposta e informações de contato.
+                        <br>
+                        Meu papel: Responsável pelo design gráfico, organização do layout, escolha de cores, tipografia e composição visual.
+                        <br>
+                        Destaque: Material utilizado em apresentação oficial do projeto, que foi vencedor do pitch no Senac Vitória.
+                        <br>
+                            <a href="imagens/1.png" data-role="button" class="abrirImagem">Panfleto - frente</a> 
+                            <a href="imagens/2.png" data-role="button"  class="abrirImagem">Panfleto - verso</a>
+                        </p>
+                    </div>
+
+                    <h3>Convite de Aniversário – “Tardezinha com Ramon”</h3>
+                    <div class="card">
+                        <p>Criação de um convite temático inspirado no estilo Rubro Negro.
+                        <br> A proposta traz cores fortes (vermelho e preto),
+                        tipografia impactante e símbolos marcantes, resultando em um design moderno e personalizado.</p>
+                        <br>
+                        <a href="imagens/convite.png" data-role="button" class="abrirImagem">Convite</a>
+                    </div>
+
+                    <h3>Cardápio – The Dolce Truffle</h3>
+                    <div class="card">
+                        <p>Desenvolvimento de um menu elegante e minimalista, com foco na clareza das informações. <br>
+                        Utilização de paleta em bordô e
+                        branco, tipografia clássica e layout organizado para destacar sabores, preços e contatos da marca.</p>
+                        <br>
+                        <a href="imagens/docevi.png" data-role="button" class="abrirImagem">Cardápio – The Dolce Truffle</a>
+                    </div>
+                    <h3>Logotipo – Ela Pode +</h3>
+                    <div class="card">
+                        <p>Concepção de uma identidade visual limpa e sofisticada, em preto e branco, transmitindo profissionalismo e confiança. 
+                        <br>A tipografia forte combinada ao símbolo “+” estilizado reforça a proposta de empoderamento e impacto social do projeto.</p>
+                        <br>
+                        <a href="imagens/logo Ela pode +.png" data-role="button" class="abrirImagem">Logotipo – Ela Pode +</a>
+                    </div>
+                    <!-- POPUP -->
+
+                <h2>📚 Projetos Educacionais / Sociais</h2>
+                    <h3>Vice-líder de turma</h3>
+                    <div class="card">
+                        <p>Atuei como vice-líder, auxiliando na organização da turma, apoiando o professor e representando os colegas em decisões
+                    coletivas. Desenvolvi habilidades de liderança, comunicação e trabalho em equipe.</p>
+                    </div>
+
+                    <h3>Monitora de Matemática</h3>
+                    <div class="card">
+                        <p>Responsável por apoiar colegas no aprendizado de Matemática, tirando dúvidas e reforçando conteúdos. Essa experiência
+                    fortaleceu minha didática, paciência e capacidade de explicar conceitos de forma clara.</p>
+                    </div>
+                    
+                    <h3>Projeto “Ela Pode +” (Equipe Alpha Tec – Senac Vitória)</h3>
+                    <div class="card">
+                        <p>Plataforma digital de empregabilidade para mulheres, com foco em mentoria, vagas de emprego e capacitação. Participei da
+                    criação e da apresentação do projeto, que foi vencedor no pitch.</p>
+                    <a href="imagens/ft planfleto.png" data-role="button" class="abrirImagem"> Ela Pode +</a>
+                    <a href="imagens/equipe ganhadora.png" data-role="button" class="abrirImagem">Equipe ganhadora</a>
+                    </div>
+                    
+                    <h3>Se Liga na Educação!</h3>
+                <div class="card">
+                  <p>Palestra e apresentação realizadas no Dia Mundial da Educação (28 de abril), abordando a importância da educação para o
+                desenvolvimento humano e o papel da tecnologia na promoção da inclusão.
+                Conteúdo trabalhado:
+                 <br>
+                 <ul>
+
+                    <li>Impacto da tecnologia na educação;</li>
+                    <li>Acessibilidade e recursos digitais inclusivos;</li>
+                    <li>Tecnologias assistivas e meios de acessibilidade;</li>
+                    <li>Criação de um site educativo com dicas práticas de inclusão e plugin VLibras para Libras.</li>                 
+                    
+                </ul>
+                Meu papel: Coautora e apresentadora do projeto, responsável pela pesquisa, desenvolvimento dos materiais e pela palestra
+                junto com Yarllanne (Turma 342 – Senac Vitória).</p>
+                </div>
+
+                <h2>📊 Empreendedorismo / Negócios</h2>
+                    <h3>The Dollce Truffe</h3>
+                    <div class="card">
+                        <p>Além da área de tecnologia e design, também atuo no empreendedorismo, trabalhando com a produção e venda de doces
+                        artesanais. Desenvolvi o “the Dollce truffe”, um projeto extra onde ofereço cones trufados de diversos sabores, feitos com
+                        dedicação, criatividade e foco na qualidade.
+                        <br>
+                         Essa iniciativa me permite unir organização, atendimento ao cliente e
+                        gestão financeira, demonstrando minha capacidade de transformar ideias em oportunidades reais de negócio.</p>
+                    </div>
+
+                        <div class="popup" id="popupImagem">
+                            <div class="popup-content">
+                                <span class="close">&times;</span>
+                                <img id="imagemPopup" src="" alt="Pré-visualização">
+                            </div>
+                        </div>
+               
+            </section>
+
+
+            <section id="cursos">     
+                <h1>Cursos</h1>
+
+            <h3>Curso de Tranças</h3>
+            <div class="card">
+            <p><b>Nome do curso</b></p>
+            <p><b>Instituição</b></p>
+            <p><b>Carga horária (se quiser)</b></p>
+            <p><b>Ano de conclusão ou “em andamento”</b></p>   
+            </div>
+
+            <h3>Curso de Maquiagem</h3>
+            <div class="card">
+            <p><b>Nome do curso</b></p>
+            <p><b>Instituição</b></p>
+            <p><b>Carga horária (se quiser)</b></p>
+            <p><b>Ano de conclusão ou “em andamento”</b></p>   
+            </div>
+
+            <h3>Técnico em Informática para Internet</h3>
+            <div class="card">
+            <p><b>Nome do curso</b></p>
+            <p><b>Instituição</b></p>
+            <p><b>Carga horária (se quiser)</b></p>
+            <p><b>Ano de conclusão ou “em andamento”</b></p>   
+            </div>
+            </section>
+
+            <!-- Contato -->
+            <section id="contato">
+                <h2>Contato</h2>
+                <div class="card">
+                    <p>Email: mavihbarbosa16@gmail.com</p>
+                    <p>LinkedIn: <a href="#">linkedin.com/in/seunome</a></p>
+                    <p>GitHub: <a href="#">github.com/seunome</a></p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Rodapé -->
+        <footer data-role="footer" data-position="fixed">
+            <p>© 2025 - Portfólio Maria Vitória</p>
+        </footer>
+
+    </div>
+
+    <!-- Script de Toggle e Navegação -->
+     <script>
+        $(document).ready(function () {
+            // Ao clicar em um link com classe abrirImagem
+            $(".abrirImagem").click(function (e) {
+                e.preventDefault();
+                var imgSrc = $(this).attr("href");
+                $("#imagemPopup").attr("src", imgSrc);
+                $("#popupImagem").css("display", "flex");
+            });
+
+            // Fechar ao clicar no X
+            $(".close").click(function () {
+                $("#popupImagem").hide();
+            });
+
+            // Fechar ao clicar fora do conteúdo
+            $("#popupImagem").click(function (e) {
+                if (e.target.id === "popupImagem") {
+                    $("#popupImagem").hide();
+                }
+            });
+        });
+    </script>
+    <script>
+        $(document).ready(function () {
+
+            // Função genérica para todos os toggles
+            $('[id^="mostrar"]').click(function (e) {
+                e.preventDefault();
+                var idConteudo = $(this).attr('id').replace('mostrar', 'texto');
+                $('#' + idConteudo).slideToggle();
+            });
+
+            // Navegação entre seções
+            $(".menu").click(function (e) {
+                e.preventDefault();
+                var sectionId = $(this).data("section");
+
+                $("section").removeClass("active");
+                $("#" + sectionId).addClass("active");
+
+                $.mobile.silentScroll(0); // sobe para o topo
+            });
+        });
+    </script>
+
+</body>
+
+</html>
